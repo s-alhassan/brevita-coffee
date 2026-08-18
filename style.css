@@ -1,0 +1,165 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Roboto, sans-serif;
+    color: #1f2937;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:  #3b2416;
+    color:beige;
+    padding: 10px 20px;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: beige;
+}
+
+.navbar nav a:hover {
+    color: #d6a15d;
+}
+
+.hero{
+    background-color: #3b2416;
+    color: beige;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-content{
+    max-width: 500px;
+}
+
+.hero-content h1{
+    font-size: 48px;
+    font-weight: 900;
+    margin: 0 0 20px;
+}
+
+.hero-content p{
+    font-size: 18px;
+    color: #e5d8ce;
+}
+
+.hero-image{
+    width: 500px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.hero-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+button{
+    background-color: #c8894b;
+    color: beige;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #a66b3c;
+}
+
+.information{
+    text-align: center;
+    padding: 60px 80px;
+}
+
+.information h2{
+    font-size: 36px;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.information-container{
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+}
+
+.info-card{
+    width: 200px;
+}
+
+.info-card .image{
+    width: 200px;
+    height: 150px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.info-card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-card p{
+    font-size: 16px;
+    color: #4b5563;
+}
+
+.quote{
+    background-color: #f1e7dc;
+    padding: 60px 80px;
+}
+
+.quote blockquote{
+    font-size: 24px;
+    font-weight: 300;
+    font-style: italic;
+    color: #4a3425;
+    margin: 0;
+}
+
+.order-now{
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 80px;
+}
+
+.order-now button{
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+footer{
+    background-color: #3b2416;
+    text-align: center;
+    color: beige;
+    padding: 20px;
+    font-size: 14px;
+}
